@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "DNS-manager"
+version = "1.0.0"
+description = "DNS Manager - Управление DNS на macOS с поддержкой DoH, DoT, DoQ и Xbox DNS"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache License 2.0"}
+authors = [
+    { name = "Andrey Paskov", email = "vbamnup@gmail.com" }
+]
+keywords = ["dns", "macos", "doh", "dot", "doq", "xbox-dns", "network", "security"]
+classifiers = [
+    "Development Status :: 1 - Beta",
+    "Intended Audience :: System Administrators",
+    "Topic :: System :: Networking",
+    "Topic :: System :: Systems Administration",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: MacOS :: MacOS X",
+    "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/ITSphera/DNS-manager"
+Repository = "https://github.com/ITSphera/DNS-manager.git"
+Issues = "https://github.com/ITSphera/DNS-manager/issues"
+
+[project.scripts]
+dns-manager = "dnsmanager.cli:main"
+
+[tool.setuptools]
+packages = ["dnsmanager", "dnsmanager.config", "dnsmanager.core", "dnsmanager.platforms", "dnsmanager.profiles", "dnsmanager.utils"]
+
+[tool.setuptools.package-data]
+dnsmanager = ["py.typed"]
